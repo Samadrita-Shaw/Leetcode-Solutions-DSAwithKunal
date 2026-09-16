@@ -15,7 +15,7 @@
 
 ➡**Topics which are *open* for contribution:** <br>
 - [x] Flow of program
-- [x] First Java Programs
+- [ ] First Java Programs
 - [ ] Conditions and loops [*Closed*]
 - [x] Functions
 
